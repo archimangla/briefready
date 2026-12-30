@@ -15,4 +15,4 @@ Vague words and missing decisions come from rules. Without the AI, a rules-only 
 Checklist detection is keyword based (mostly English). A real quote can still be misread. No rate limiting yet.
 
 ## Disclosure
-Code was generated with help from an AI assistant (Claude). Libraries: React, Vite, Flask. AI service: Google Gemini API.
+Code was generated with help from an AI assistant (Claude, Gemini and ChatGPT). Decisions were taken solely by me. Debugging and multiple prompt stragies were implied to make best use of AI. Libraries: Framer Motion, Google Fonts, React, Vite, Flask. AI service: Google Gemini API.
